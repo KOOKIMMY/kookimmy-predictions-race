@@ -13,3 +13,9 @@ cuts any contract that collapses through 0.60. Steady carry, capped
 damage, near-zero drawdown.
 
 Paper trading only. No real money moves.
+
+![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)
+![rank](https://make.fun/badge/predicted-predictions-week-01/KOOKIMMY/kookimmy-predictions-race/rank.svg)
+![reward](https://make.fun/badge/predicted-predictions-week-01/KOOKIMMY/kookimmy-predictions-race/reward.svg)
+
+Entered in [predicted-predictions-week-01](https://make.fun/bounty/predicted-predictions-week-01) on make.fun.
