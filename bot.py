@@ -23,6 +23,7 @@ FAVOURITE_MAX = 0.97     # above this the carry is too thin for the risk
 COLLAPSE_CUT = 0.60      # exit if a held contract falls through here
 MAX_PER_CONTRACT_USD = 1500
 MAX_POSITIONS = 12
+POLL_SECONDS = 1800
 _counter = 0
 
 
@@ -101,4 +102,4 @@ if __name__ == "__main__":
             print(time.strftime("%H:%M:%S"), rebalance(), flush=True)
         except Exception as exc:
             print("error", exc, flush=True)
-        time.sleep(1800)
+        time.sleep(POLL_SECONDS)
